@@ -1,0 +1,6 @@
+com.jkuat.attendsafe.test.app-jetified-core-1.5.0-0 C:\Users\user\.gradle\caches\transforms-3\0525414b12d20e7bb821f48942c51d3d\transformed\jetified-core-1.5.0\res
+com.jkuat.attendsafe.test.app-jetified-annotation-experimental-1.3.0-1 C:\Users\user\.gradle\caches\transforms-3\62028b5e51dd96589b1bbb4fb5a2c301\transformed\jetified-annotation-experimental-1.3.0\res
+com.jkuat.attendsafe.test.app-androidTest-2 C:\Users\user\Desktop\ATTENDSAFE\AttendSafe_Android (1)\ATTEND\app\build\generated\res\resValues\androidTest\debug
+com.jkuat.attendsafe.test.app-mergeDebugAndroidTestResources-3 C:\Users\user\Desktop\ATTENDSAFE\AttendSafe_Android (1)\ATTEND\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.jkuat.attendsafe.test.app-mergeDebugAndroidTestResources-4 C:\Users\user\Desktop\ATTENDSAFE\AttendSafe_Android (1)\ATTEND\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.jkuat.attendsafe.test.app-merged_res-5 C:\Users\user\Desktop\ATTENDSAFE\AttendSafe_Android (1)\ATTEND\app\build\intermediates\merged_res\debugAndroidTest

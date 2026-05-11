@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.jkuat.attendsafe.app-mergeDebugResources-66:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\user\\.gradle\\caches\\transforms-3\\fcc2e777f0294577ff80d05ffb1a8678\\transformed\\appcompat-1.6.1\\res\\values-port\\values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

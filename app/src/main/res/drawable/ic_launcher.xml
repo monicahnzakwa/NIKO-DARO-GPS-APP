@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Background -->
+    <path
+        android:fillColor="#001F3F"
+        android:pathData="M2,2h20v20h-20z" />
+    <!-- Graduation Hat -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M12,5 L20,9 L12,13 L4,9 Z" />
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M6,10 L6,13 C6,13 6,16 12,16 C18,16 18,13 18,13 L18,10 L12,13 Z" />
+</vector>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1012859965478",
+    "project_id": "attendsafe-2fd00",
+    "storage_bucket": "attendsafe-2fd00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1012859965478:android:f974a36b9d0b4d4e9b56e7",
+        "android_client_info": {
+          "package_name": "com.jkuat.attendsafe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD77cLe-kgFvfZg4RafOnUCPpeu20JpxUk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

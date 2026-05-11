@@ -1,0 +1,5 @@
+-keep class com.jkuat.attendsafe.data.model.** { *; }
+-keep class com.google.firebase.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-keep @kotlinx.parcelize.Parcelize class

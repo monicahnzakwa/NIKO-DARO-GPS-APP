@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#060A12</color>
+    <color name="black">#000000</color>
+    <color name="blue">#4E9BE8</color>
+    <color name="blue_dim">#154E9BE8</color>
+    <color name="border">#12FFFFFF</color>
+    <color name="colorBackground">#060A12</color>
+    <color name="colorError">#E8524A</color>
+    <color name="colorOnBackground">#DCE6F5</color>
+    <color name="colorOnError">#FFFFFF</color>
+    <color name="colorOnPrimary">#000000</color>
+    <color name="colorOnSecondary">#000000</color>
+    <color name="colorOnSurface">#DCE6F5</color>
+    <color name="colorPrimary">#F5A623</color>
+    <color name="colorPrimaryVariant">#C07D00</color>
+    <color name="colorSecondary">#28C98A</color>
+    <color name="colorSurface">#0C1220</color>
+    <color name="gold">#F5A623</color>
+    <color name="gold_dim">#1AF5A623</color>
+    <color name="green">#28C98A</color>
+    <color name="green_dim">#1528C98A</color>
+    <color name="purple">#9B6EF3</color>
+    <color name="purple_dim">#159B6EF3</color>
+    <color name="red">#E8524A</color>
+    <color name="red_dim">#15E8524A</color>
+    <color name="surface1">#0C1220</color>
+    <color name="surface2">#101826</color>
+    <color name="surface3">#16202E</color>
+    <color name="surface4">#1E2D40</color>
+    <color name="text_dim">#334A63</color>
+    <color name="text_muted">#5E7A99</color>
+    <color name="text_primary">#DCE6F5</color>
+    <color name="white">#FFFFFF</color>
+    <string name="already_signed">✅ Already Signed</string>
+    <string name="app_name">NIKO DARO</string>
+    <string name="approve">✓ Approve</string>
+    <string name="approve_all">Approve All</string>
+    <string name="attendance_saved">Attendance saved ✅</string>
+    <string name="drop_pin">Drop Pin on Map</string>
+    <string name="email_hint">your@jkuat.ac.ke</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="gcm_defaultSenderId" translatable="false">1012859965478</string>
+    <string name="geofence_manual_override">📍 Lecturer set location manually</string>
+    <string name="geofence_updated">Geofence updated — students notified!</string>
+    <string name="google_api_key" translatable="false">AIzaSyD77cLe-kgFvfZg4RafOnUCPpeu20JpxUk</string>
+    <string name="google_app_id" translatable="false">1:1012859965478:android:f974a36b9d0b4d4e9b56e7</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD77cLe-kgFvfZg4RafOnUCPpeu20JpxUk</string>
+    <string name="google_maps_key">YOUR_GOOGLE_MAPS_API_KEY_HERE</string>
+    <string name="google_storage_bucket" translatable="false">attendsafe-2fd00.firebasestorage.app</string>
+    <string name="gps_acquiring">Acquiring GPS signal…</string>
+    <string name="gps_inside">✓ Inside geofence</string>
+    <string name="gps_outside">✗ Outside geofence</string>
+    <string name="manual_coords">Manual Coordinates</string>
+    <string name="notif_channel_name">NIKO DARO Alerts</string>
+    <string name="notif_geofence_updated">Geofence location updated for %1$s</string>
+    <string name="notif_session_opened">Session opened for %1$s</string>
+    <string name="password_hint">Password</string>
+    <string name="pending_approvals">Pending Approvals</string>
+    <string name="project_id" translatable="false">attendsafe-2fd00</string>
+    <string name="push_to_students">✓ Confirm &amp; Push to Students</string>
+    <string name="register">Register</string>
+    <string name="reject">✗ Reject</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_lecturer">Lecturer</string>
+    <string name="role_student">Student</string>
+    <string name="session_closed">Session Closed</string>
+    <string name="session_open">Session Open</string>
+    <string name="set_geofence">Set Geofence</string>
+    <string name="sign_attendance">Sign Attendance</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="use_my_gps">📡 Use My GPS</string>
+    <style name="Theme.AttendSafe" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorOnBackground">@color/colorOnBackground</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="colorOnError">@color/colorOnError</item>
+
+        
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_muted</item>
+
+        
+        <item name="boxStrokeColor">@color/gold</item>
+        <item name="hintTextColor">@color/text_muted</item>
+    </style>
+</resources>

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/landingFragment">
+
+    <!-- ══ ENTRY ══ -->
+    <fragment
+        android:id="@+id/landingFragment"
+        android:name="com.jkuat.attendsafe.ui.login.LandingFragment"
+        android:label="Welcome"
+        tools:layout="@layout/fragment_landing">
+        <action
+            android:id="@+id/action_landing_to_login"
+            app:destination="@id/loginFragment" />
+        <action
+            android:id="@+id/action_landing_to_register"
+            app:destination="@id/registerFragment" />
+    </fragment>
+
+    <!-- ══ AUTH ══ -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.jkuat.attendsafe.ui.login.LoginFragment"
+        android:label="Sign In"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_login_to_studentHome"
+            app:destination="@id/studentHomeFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true"/>
+        <action
+            android:id="@+id/action_login_to_lecturerDash"
+            app:destination="@id/lecturerDashFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true"/>
+        <action
+            android:id="@+id/action_login_to_adminDash"
+            app:destination="@id/adminDashFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true"/>
+        <action
+            android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.jkuat.attendsafe.ui.login.RegisterFragment"
+        android:label="Register"
+        tools:layout="@layout/fragment_register">
+        <action
+            android:id="@+id/action_register_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true"/>
+    </fragment>
+
+    <!-- ══ STUDENT ══ -->
+    <fragment
+        android:id="@+id/studentHomeFragment"
+        android:name="com.jkuat.attendsafe.ui.student.StudentHomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_student_home">
+        <action
+            android:id="@+id/action_studentHome_to_attendance"
+            app:destination="@id/studentAttendanceFragment"/>
+        <action
+            android:id="@+id/action_studentHome_to_reports"
+            app:destination="@id/studentReportsFragment"/>
+        <action
+            android:id="@+id/action_studentHome_to_login"
+            app:destination="@id/landingFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/studentAttendanceFragment"
+        android:name="com.jkuat.attendsafe.ui.student.StudentAttendanceFragment"
+        android:label="Sign Attendance"
+        tools:layout="@layout/fragment_student_attendance">
+        <argument
+            android:name="classId"
+            app:argType="string"/>
+        <action
+            android:id="@+id/action_studentAttendance_to_reports"
+            app:destination="@id/studentReportsFragment"
+            app:popUpTo="@id/studentHomeFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/studentReportsFragment"
+        android:name="com.jkuat.attendsafe.ui.student.StudentReportsFragment"
+        android:label="My Attendance"
+        tools:layout="@layout/fragment_student_reports"/>
+
+    <!-- ══ LECTURER ══ -->
+    <fragment
+        android:id="@+id/lecturerDashFragment"
+        android:name="com.jkuat.attendsafe.ui.lecturer.LecturerDashFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_lecturer_dash">
+        <action
+            android:id="@+id/action_lecturerDash_to_setGeofence"
+            app:destination="@id/setGeofenceFragment"/>
+        <action
+            android:id="@+id/action_lecturerDash_to_attendanceView"
+            app:destination="@id/lecturerAttendanceFragment"/>
+        <action
+            android:id="@+id/action_lecturerDash_to_addClass"
+            app:destination="@id/addClassFragment"/>
+        <action
+            android:id="@+id/action_lecturerDash_to_profile"
+            app:destination="@id/lecturerProfileFragment"/>
+        <action
+            android:id="@+id/action_lecturerDash_to_login"
+            app:destination="@id/landingFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/lecturerProfileFragment"
+        android:name="com.jkuat.attendsafe.ui.lecturer.LecturerProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_lecturer_profile"/>
+
+    <fragment
+        android:id="@+id/addClassFragment"
+        android:name="com.jkuat.attendsafe.ui.lecturer.AddClassFragment"
+        android:label="Add Class"
+        tools:layout="@layout/fragment_add_class">
+        <action
+            android:id="@+id/action_addClass_to_setGeofence"
+            app:destination="@id/setGeofenceFragment"
+            app:popUpTo="@id/lecturerDashFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/setGeofenceFragment"
+        android:name="com.jkuat.attendsafe.ui.lecturer.SetGeofenceFragment"
+        android:label="Set Geofence"
+        tools:layout="@layout/fragment_set_geofence">
+        <argument
+            android:name="classId"
+            app:argType="string"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/lecturerAttendanceFragment"
+        android:name="com.jkuat.attendsafe.ui.lecturer.LecturerAttendanceFragment"
+        android:label="Attendance"
+        tools:layout="@layout/fragment_lecturer_attendance">
+        <argument
+            android:name="classId"
+            app:argType="string"/>
+        <action
+            android:id="@+id/action_attendance_to_reportPreview"
+            app:destination="@id/reportPreviewFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reportPreviewFragment"
+        android:name="com.jkuat.attendsafe.ui.lecturer.ReportPreviewFragment"
+        android:label="Generated Report"
+        tools:layout="@layout/fragment_report_preview">
+        <argument
+            android:name="classId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- ══ ADMIN ══ -->
+    <fragment
+        android:id="@+id/adminDashFragment"
+        android:name="com.jkuat.attendsafe.ui.admin.AdminDashFragment"
+        android:label="Admin Dashboard"
+        tools:layout="@layout/fragment_admin_dash">
+        <action
+            android:id="@+id/action_adminDash_to_users"
+            app:destination="@id/adminUsersFragment"/>
+        <action
+            android:id="@+id/action_adminDash_to_classes"
+            app:destination="@id/adminClassesFragment"/>
+        <action
+            android:id="@+id/action_adminDash_to_attendance"
+            app:destination="@id/adminAttendanceFragment"/>
+        <action
+            android:id="@+id/action_adminDash_to_login"
+            app:destination="@id/landingFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/adminUsersFragment"
+        android:name="com.jkuat.attendsafe.ui.admin.AdminUsersFragment"
+        android:label="Users"
+        tools:layout="@layout/fragment_admin_users"/>
+
+    <fragment
+        android:id="@+id/adminClassesFragment"
+        android:name="com.jkuat.attendsafe.ui.admin.AdminClassesFragment"
+        android:label="Classes"
+        tools:layout="@layout/fragment_admin_classes">
+        <action
+            android:id="@+id/action_adminClasses_to_addClass"
+            app:destination="@id/addClassFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/adminAttendanceFragment"
+        android:name="com.jkuat.attendsafe.ui.admin.AdminAttendanceFragment"
+        android:label="Attendance Records"
+        tools:layout="@layout/fragment_admin_attendance"/>
+
+</navigation>

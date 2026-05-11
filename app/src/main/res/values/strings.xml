@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NIKO DARO</string>
+    <string name="google_maps_key">YOUR_GOOGLE_MAPS_API_KEY_HERE</string>
+
+    <!-- Auth -->
+    <string name="sign_in">Sign In</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="register">Register</string>
+    <string name="email_hint">your@jkuat.ac.ke</string>
+    <string name="password_hint">Password</string>
+
+    <!-- Roles -->
+    <string name="role_student">Student</string>
+    <string name="role_lecturer">Lecturer</string>
+    <string name="role_admin">Admin</string>
+
+    <!-- GPS -->
+    <string name="gps_acquiring">Acquiring GPS signal…</string>
+    <string name="gps_inside">✓ Inside geofence</string>
+    <string name="gps_outside">✗ Outside geofence</string>
+    <string name="geofence_manual_override">📍 Lecturer set location manually</string>
+
+    <!-- Session -->
+    <string name="session_open">Session Open</string>
+    <string name="session_closed">Session Closed</string>
+    <string name="sign_attendance">Sign Attendance</string>
+    <string name="already_signed">✅ Already Signed</string>
+    <string name="attendance_saved">Attendance saved ✅</string>
+    <string name="export_csv">Export CSV</string>
+
+    <!-- Geofence -->
+    <string name="set_geofence">Set Geofence</string>
+    <string name="use_my_gps">📡 Use My GPS</string>
+    <string name="drop_pin">Drop Pin on Map</string>
+    <string name="manual_coords">Manual Coordinates</string>
+    <string name="push_to_students">✓ Confirm &amp; Push to Students</string>
+    <string name="geofence_updated">Geofence updated — students notified!</string>
+
+    <!-- Admin -->
+    <string name="pending_approvals">Pending Approvals</string>
+    <string name="approve">✓ Approve</string>
+    <string name="reject">✗ Reject</string>
+    <string name="approve_all">Approve All</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">NIKO DARO Alerts</string>
+    <string name="notif_session_opened">Session opened for %1$s</string>
+    <string name="notif_geofence_updated">Geofence location updated for %1$s</string>
+</resources>

@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_student_home.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_student_home.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_admin_dash.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_admin_dash.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/item_class.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/item_class.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_admin_classes.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_admin_classes.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_student_reports.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_student_reports.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_student_attendance.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_student_attendance.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_lecturer_dash.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_lecturer_dash.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_lecturer_profile.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_lecturer_profile.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_lecturer_attendance.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_lecturer_attendance.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_admin_attendance.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_admin_attendance.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/item_pending_user.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/item_pending_user.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_landing.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_landing.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_set_geofence.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_set_geofence.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_add_class.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_add_class.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_admin_users.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_admin_users.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/item_lecturer_class.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/item_lecturer_class.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/item_user.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/item_user.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/item_metric_card.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/item_metric_card.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_report_preview.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_report_preview.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/item_attendance.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/item_attendance.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/activity_main.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_register.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.jkuat.attendsafe.app-mergeReleaseResources-67:/layout/fragment_login.xml",
+        "source": "com.jkuat.attendsafe.app-main-69:/layout/fragment_login.xml"
+    }
+]
