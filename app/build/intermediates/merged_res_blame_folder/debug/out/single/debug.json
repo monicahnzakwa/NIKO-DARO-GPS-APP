@@ -4,16 +4,48 @@
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_lecturer_attendance.xml"
     },
     {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_register.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_scanner_sweep.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\scanner_sweep.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_admin_users.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_admin_users.xml"
+    },
+    {
         "merged": "com.jkuat.attendsafe.app-merged_res-68:/layout_fragment_report_preview.xml.flat",
         "source": "com.jkuat.attendsafe.app-main-70:/layout/fragment_report_preview.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_admin_dash.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_admin_dash.xml"
     },
     {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_item_attendance.xml.flat",
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\item_attendance.xml"
     },
     {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\activity_main.xml"
+    },
+    {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_email.xml.flat",
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\ic_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\ic_launcher.xml"
     },
     {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_close.xml.flat",
@@ -22,6 +54,10 @@
     {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_check.xml.flat",
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_radar_ring.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\radar_ring.xml"
     },
     {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_item_class.xml.flat",
@@ -48,36 +84,72 @@
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\item_user.xml"
     },
     {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_admin_attendance.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_admin_attendance.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_add_class.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_add_class.xml"
+    },
+    {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_back.xml.flat",
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_login.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_login.xml"
     },
     {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_student_home.xml.flat",
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_student_home.xml"
     },
     {
-        "merged": "com.jkuat.attendsafe.app-merged_res-68:/layout_fragment_landing.xml.flat",
-        "source": "com.jkuat.attendsafe.app-main-70:/layout/fragment_landing.xml"
-    },
-    {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_item_metric_card.xml.flat",
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\item_metric_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_set_geofence.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_set_geofence.xml"
     },
     {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_launcher_background.xml.flat",
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\ic_launcher_background.xml"
     },
     {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_pill_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\pill_background.xml"
+    },
+    {
         "merged": "com.jkuat.attendsafe.app-merged_res-68:/layout_fragment_register.xml.flat",
         "source": "com.jkuat.attendsafe.app-main-70:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_landing.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_landing.xml"
     },
     {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_lecturer_dash.xml.flat",
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_lecturer_dash.xml"
     },
     {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_dot_blue.xml.flat",
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\dot_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_item_pending_user.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\item_pending_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_lecturer_profile.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_lecturer_profile.xml"
     },
     {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_compass.xml.flat",
@@ -100,86 +172,6 @@
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_student_attendance.xml"
     },
     {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_graduation_hat.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\ic_graduation_hat.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_register.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_register.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_launcher_foreground.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\ic_launcher_foreground.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_scanner_sweep.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\scanner_sweep.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_admin_users.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_admin_users.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_admin_dash.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_admin_dash.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\activity_main.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_launcher.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\ic_launcher.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_radar_ring.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\radar_ring.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_admin_attendance.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_admin_attendance.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_add_class.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_add_class.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_login.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_login.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_lock.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\ic_lock.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_set_geofence.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_set_geofence.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_pill_background.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\pill_background.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_landing.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_landing.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\mipmap-anydpi-v26\\ic_launcher.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_item_pending_user.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\item_pending_user.xml"
-    },
-    {
-        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\layout_fragment_lecturer_profile.xml.flat",
-        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_lecturer_profile.xml"
-    },
-    {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\navigation_nav_graph.xml.flat",
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\navigation\\nav_graph.xml"
     },
@@ -190,5 +182,9 @@
     {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_dot_gold.xml.flat",
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\dot_gold.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-merged_res-68:\\drawable_ic_graduation_hat.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\drawable\\ic_graduation_hat.xml"
     }
 ]

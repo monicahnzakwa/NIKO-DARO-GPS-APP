@@ -3,7 +3,7 @@
     dir="C:\Users\user\Desktop\ATTENDSAFE\AttendSafe_Android (1)\ATTEND\app"
     name=":app"
     type="APP"
-    maven="NIKO DARO:app:"
+    maven="GEOATTEND:app:"
     agpVersion="8.2.2"
     buildFolder="build"
     bootClassPath="C:\Users\user\AppData\Local\Android\Sdk\platforms\android-34\android.jar;C:\Users\user\AppData\Local\Android\Sdk\build-tools\34.0.0\core-lambda-stubs.jar"

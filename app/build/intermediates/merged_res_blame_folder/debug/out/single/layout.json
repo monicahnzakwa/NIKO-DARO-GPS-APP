@@ -56,10 +56,6 @@
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\fragment_student_home.xml"
     },
     {
-        "merged": "com.jkuat.attendsafe.app-mergeDebugResources-67:/layout/fragment_landing.xml",
-        "source": "com.jkuat.attendsafe.app-main-70:/layout/fragment_landing.xml"
-    },
-    {
         "merged": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-mergeDebugResources-67:\\layout\\item_metric_card.xml",
         "source": "C:\\Users\\user\\.gradle\\daemon\\8.5\\com.jkuat.attendsafe.app-main-70:\\layout\\item_metric_card.xml"
     },
