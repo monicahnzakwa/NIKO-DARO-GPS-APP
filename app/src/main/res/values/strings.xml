@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">GEOATTEND</string>
+    <string name="app_name">niko daro</string>
     <string name="google_maps_key">YOUR_GOOGLE_MAPS_API_KEY_HERE</string>
 
     <!-- Auth -->
@@ -44,7 +44,7 @@
     <string name="approve_all">Approve All</string>
 
     <!-- Notifications -->
-    <string name="notif_channel_name">GEOATTEND Alerts</string>
+    <string name="notif_channel_name">niko daro Alerts</string>
     <string name="notif_session_opened">Session opened for %1$s</string>
     <string name="notif_geofence_updated">Geofence location updated for %1$s</string>
 </resources>
